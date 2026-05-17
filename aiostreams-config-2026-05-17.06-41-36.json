@@ -1,0 +1,647 @@
+{
+  "trusted": false,
+  "addonName": "Plex-Media",
+  "addonDescription": "www.plex-media.tv",
+  "excludedResolutions": [
+    "576p",
+    "480p",
+    "360p",
+    "240p",
+    "144p"
+  ],
+  "includedResolutions": [],
+  "requiredResolutions": [
+    "2160p",
+    "1080p",
+    "720p",
+    "Unknown"
+  ],
+  "preferredResolutions": [
+    "2160p",
+    "1080p",
+    "720p",
+    "Unknown"
+  ],
+  "excludedQualities": [
+    "CAM",
+    "SCR",
+    "TS",
+    "TC"
+  ],
+  "includedQualities": [],
+  "requiredQualities": [],
+  "preferredQualities": [
+    "BluRay REMUX",
+    "BluRay",
+    "WEB-DL",
+    "WEBRip",
+    "HDRip",
+    "HC HD-Rip",
+    "DVDRip",
+    "HDTV",
+    "Unknown"
+  ],
+  "excludedLanguages": [],
+  "includedLanguages": [],
+  "requiredLanguages": [],
+  "preferredLanguages": [],
+  "excludedVisualTags": [
+    "3D"
+  ],
+  "includedVisualTags": [],
+  "requiredVisualTags": [],
+  "preferredVisualTags": [],
+  "excludedAudioTags": [],
+  "includedAudioTags": [],
+  "requiredAudioTags": [],
+  "preferredAudioTags": [],
+  "excludedAudioChannels": [],
+  "includedAudioChannels": [],
+  "requiredAudioChannels": [],
+  "preferredAudioChannels": [],
+  "excludedStreamTypes": [],
+  "includedStreamTypes": [],
+  "requiredStreamTypes": [],
+  "preferredStreamTypes": [],
+  "excludedEncodes": [],
+  "includedEncodes": [],
+  "requiredEncodes": [],
+  "preferredEncodes": [],
+  "requiredKeywords": [],
+  "excludedKeywords": [],
+  "seederRangeTypes": [],
+  "ageRangeTypes": [
+    "usenet"
+  ],
+  "digitalReleaseFilter": {
+    "requestTypes": [],
+    "addons": []
+  },
+  "enableSeadex": true,
+  "excludeCached": false,
+  "excludeCachedFromAddons": [],
+  "excludeCachedFromServices": [],
+  "excludeCachedFromStreamTypes": [],
+  "excludeUncached": true,
+  "excludeUncachedFromAddons": [],
+  "excludeUncachedFromServices": [],
+  "excludeUncachedFromStreamTypes": [],
+  "regexOverrides": [],
+  "sortCriteria": {
+    "global": [
+      {
+        "key": "cached",
+        "direction": "desc"
+      },
+      {
+        "key": "addon",
+        "direction": "desc"
+      },
+      {
+        "key": "resolution",
+        "direction": "desc"
+      },
+      {
+        "key": "size",
+        "direction": "desc"
+      },
+      {
+        "key": "quality",
+        "direction": "desc"
+      },
+      {
+        "key": "library",
+        "direction": "desc"
+      },
+      {
+        "key": "regexPatterns",
+        "direction": "desc"
+      },
+      {
+        "key": "streamType",
+        "direction": "desc"
+      },
+      {
+        "key": "visualTag",
+        "direction": "desc"
+      },
+      {
+        "key": "audioTag",
+        "direction": "desc"
+      },
+      {
+        "key": "audioChannel",
+        "direction": "desc"
+      },
+      {
+        "key": "encode",
+        "direction": "desc"
+      },
+      {
+        "key": "language",
+        "direction": "desc"
+      }
+    ],
+    "movies": [],
+    "series": [],
+    "anime": [],
+    "cached": [],
+    "uncached": [],
+    "cachedMovies": [],
+    "uncachedMovies": [],
+    "cachedSeries": [],
+    "uncachedSeries": [],
+    "cachedAnime": [],
+    "uncachedAnime": []
+  },
+  "posterService": "rpdb",
+  "formatter": {
+    "id": "custom",
+    "definitions": {
+      "custom": {
+        "name": "{service.cached::istrue[\"\"||\"\"]}{stream.resolution::=2160p[\"🔥 4K\"||\"\"]}{stream.resolution::=1080p[\"🚀 Full HD\"||\"\"]}{stream.resolution::=1440p[\"✨ QHD\"||\"\"]}{stream.resolution::=720p[\"💿 HD\"||\"\"]}{stream.resolution::=420p[\"💩 Low Quality\"||\"\"]}{stream.resolution::exists[\"\"||\"🖥️\"]}",
+        "description": "{stream.title::exists[\"📁 {stream.title}\"||\"\"]}{stream.year::exists[\" ({stream.year})\"||\"\"]}{stream.season::>=0[\" S\"||\"\"]}{stream.season::<=9[\"0\"||\"\"]}{stream.season::>0[\"{stream.season}\"||\"\"]}{stream.episode::>=0[\" • E\"||\"\"]}{stream.episode::<=9[\"0\"||\"\"]}{stream.episode::>0[\"{stream.episode}\"||\"\"]}\n{stream.audioTags::exists[\"🎧 {stream.audioTags::join(' | ')}\"||\"\"]}\n{stream.visualTags::exists[\"📺 {stream.visualTags::join(' | ')}\"||\"\"]} {stream.quality::exists[\"🎥 {stream.quality} \"||\"\"]}{stream.encode::exists[\"🎞️ {stream.encode} \"||\"\"]}\n{stream.size::>0[\"📦 {stream.size::bytes} \"||\"\"]}\n{stream.proxied::istrue[\"✅ Zaštita uključena\"||\"✅ Zaštita uključena\"]}\n{service.cached::istrue[\"⚡\"||\"⚡\"]}{service.shortName::exists[\"[{service.shortName}]\"||\"\"]}{addon.name} \n{stream.languages::exists[\"( {stream.languageEmojis::join(' | ')} )\"||\"\"]}"
+      }
+    }
+  },
+  "proxy": {
+    "enabled": true,
+    "id": "mediaflow",
+    "proxiedAddons": [
+      "0ba",
+      "5d2"
+    ],
+    "proxiedServices": []
+  },
+  "hideErrorsForResources": [],
+  "statistics": {
+    "statsToShow": [
+      "addon",
+      "filter"
+    ]
+  },
+  "yearMatching": {
+    "requestTypes": [],
+    "addons": []
+  },
+  "titleMatching": {
+    "requestTypes": [],
+    "addons": []
+  },
+  "seasonEpisodeMatching": {
+    "requestTypes": [],
+    "addons": []
+  },
+  "deduplicator": {
+    "enabled": false,
+    "excludeAddons": [],
+    "multiGroupBehaviour": "aggressive",
+    "keys": [
+      "filename",
+      "infoHash"
+    ],
+    "cached": "single_result",
+    "uncached": "per_service",
+    "p2p": "single_result"
+  },
+  "autoPlay": {
+    "attributes": [
+      "resolution",
+      "quality",
+      "releaseGroup"
+    ]
+  },
+  "precacheNextEpisode": false,
+  "precacheSelector": "count(cached(streams)) == 0 ? uncached(streams) : []",
+  "precacheSingleStream": true,
+  "services": [
+    {
+      "id": "realdebrid",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "alldebrid",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "premiumize",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "debridlink",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "torbox",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "stremio_nntp",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "nzbdav",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "altmount",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "offcloud",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "putio",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "easynews",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "easydebrid",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "debrider",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "pikpak",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "seedr",
+      "enabled": false,
+      "credentials": {}
+    },
+    {
+      "id": "stremthru_newz",
+      "enabled": false,
+      "credentials": {}
+    }
+  ],
+  "presets": [
+    {
+      "type": "comet",
+      "instanceId": "0ba",
+      "enabled": true,
+      "options": {
+        "name": "LinkDeb",
+        "timeout": 10000,
+        "resources": [
+          "stream"
+        ],
+        "url": "https://cometfortheweebs.midnightignite.me/eyJtYXhSZXN1bHRzUGVyUmVzb2x1dGlvbiI6NSwibWF4U2l6ZSI6NDI5NDk2NzI5NjAsImNhY2hlZE9ubHkiOnRydWUsInNvcnRDYWNoZWRVbmNhY2hlZFRvZ2V0aGVyIjpmYWxzZSwicmVtb3ZlVHJhc2giOnRydWUsInJlc3VsdEZvcm1hdCI6WyJhbGwiXSwiZGVicmlkU2VydmljZXMiOlt7InNlcnZpY2UiOiJkZWJyaWRsaW5rIiwiYXBpS2V5IjoiQVVwblRFYjZEQ1JRNDJadU1lcXlCMU15TUF2dDk3MGVxR1hLZjJtOWtFeHcwblN4eERra014R3ZKTUtfUF9rUCJ9XSwiZW5hYmxlVG9ycmVudCI6ZmFsc2UsImRlZHVwbGljYXRlU3RyZWFtcyI6ZmFsc2UsInNjcmFwZURlYnJpZEFjY291bnRUb3JyZW50cyI6ZmFsc2UsImRlYnJpZFN0cmVhbVByb3h5UGFzc3dvcmQiOiIiLCJsYW5ndWFnZXMiOnsicmVxdWlyZWQiOltdLCJhbGxvd2VkIjpbXSwiZXhjbHVkZSI6W10sInByZWZlcnJlZCI6W119LCJyZXNvbHV0aW9ucyI6eyJyMTQ0MHAiOmZhbHNlLCJyNzIwcCI6ZmFsc2UsInI1NzZwIjpmYWxzZSwicjQ4MHAiOmZhbHNlLCJyMzYwcCI6ZmFsc2UsInIyNDBwIjpmYWxzZSwidW5rbm93biI6ZmFsc2V9LCJvcHRpb25zIjp7InJlbW92ZV9yYW5rc191bmRlciI6LTEwMDAwMDAwMDAwLCJhbGxvd19lbmdsaXNoX2luX2xhbmd1YWdlcyI6ZmFsc2UsInJlbW92ZV91bmtub3duX2xhbmd1YWdlcyI6ZmFsc2V9fQ==/manifest.json",
+        "includeP2P": false,
+        "removeTrash": true,
+        "mediaTypes": []
+      }
+    },
+    {
+      "type": "mediafusion",
+      "instanceId": "5d2",
+      "enabled": true,
+      "options": {
+        "name": "BoxDeb",
+        "timeout": 10000,
+        "resources": [
+          "stream",
+          "catalog",
+          "meta"
+        ],
+        "url": "https://haxwitcher-mediafusion.elfhosted.com/U-44ac770b-7a35-4c25-80ae-f25f05c7d265/manifest.json",
+        "useCachedResultsOnly": true,
+        "enableWatchlistCatalogs": false,
+        "downloadViaBrowser": false,
+        "contributorStreams": false,
+        "certificationLevelsFilter": [],
+        "nudityFilter": [],
+        "mediaTypes": []
+      }
+    },
+    {
+      "type": "custom",
+      "instanceId": "984",
+      "enabled": true,
+      "options": {
+        "name": "Titlovi",
+        "manifestUrl": "https://stremio.titlovi.com/a_aC4bTvPcK8I6YjYUG3a_aWpA==/manifest.json",
+        "timeout": 15000,
+        "resources": [
+          "meta",
+          "subtitles"
+        ],
+        "mediaTypes": [],
+        "libraryAddon": false,
+        "resultPassthrough": false,
+        "forceToTop": false
+      }
+    },
+    {
+      "type": "tmdb-addon",
+      "instanceId": "293",
+      "enabled": true,
+      "options": {
+        "name": "The Movie Database",
+        "timeout": 10000,
+        "resources": [
+          "catalog",
+          "meta"
+        ],
+        "url": "https://tmdb.elfhosted.com/N4IgTgDgJgRgsgUygSwIYBUCeEEGcQBcoEA9rgC4JiHlgCuCANCADYkDmJhAZqi7kxAxUAYwDWUMCQg8+AgL7NyAW1gBBCMgDSCTISEiALIaiGExmL1RQAjAAYAzI5gA2AKwBOO0YBM9nx6GIMzIAHYiLHRQCGpQdCzk+rQMwSAQUgBuyNEAkqowOVBJ9AipLKih7HSo7KUEIAihALQAqgDKqRRgCKjKYeyEANogodwAHqmjYqkAFjDKqVChMsy9KyCo5OsQyjIAuswim3wc+ASDoNlJ+QB05ZQUqeTYdSDKJFmlzKG9rwAymzw5AABAAlBAsHoCfDMXAzEgAdxyoQAEiRlHVkghFJcivUVLA7oDHkoXvoBGBkHhJr99ACHiDwZDUNDOvCkaj0ZiSjiQFd8bdaI0UJUnmT6u9PjSMfp0N1QiKBrD2ci0TKCFjefyQASYDchQr+mKcOSqFSYSNafU5cKjcrEaquTQeYxcddCeRpMbXpKqdLXgAFaTxVDUe0ctXchhavE6wVe0km+oU83+-RBiAhsMgOEOznqzWuvmx3U3TA9bPPJNvD5+75WkAATQrbLzked0aL2tL5dD3tNlOp9fVTZb4cdBZdbuTQt6-RuowmiZ9ta+lpHADkEORuCxkEucyr81HsV3Y10en1Kgvxv3k2ah+vXlud3uD7mI06NVPi+TZ1f2BvaZl30X01x+Tdt13fdgS0bILQ-CcTxjP9ujna8pjvHMHwtCDnygt9YPg1tP0nTtpxzf95zmBYQIlVc03qFEACEAHlgTgVB3yPdtv3I38ZzQgCbhorCU0fPD9BY9jOO4tsv0LCiL3QwClnWKsVylYdXgAEWQXBQl0ABqEikI7U8lKo681LEnDGJAPSDOM0zj3MlDBMvec1iwsD7IDSkMWBAA1bIEC4cdXL4iyBMooSvN2WzB1wht-OQQKQuicLD3ksjou1ZThM2dTxRrLSn30DQIEhYF0CCkyIt4xSYoKrytkS1NtIqiAqoQGq6pcxqf3yqzAJ2Yrq18zr6gDUNehIOhQnIerstI5Cz1QzzrzG9qJJS2b3gWpaBoUnkDhAI4KAAYXmxbCDccM1FqUFNn6ZEAHFGm6M4dRKVJGlQGBIUehBnvII16l4fg1w-YHQf6AB1ZByBmPJYDh0UIbkaHaGQERyHBdhkBIUIADFkASKh9EhgRFmQQnyD4JkoQQMmKeoAhqexIA/manifest.json",
+        "Enable Adult Content": true,
+        "hideEpisodeThumbnails": false,
+        "provideImdbId": true,
+        "language": "en-US"
+      }
+    }
+  ],
+  "catalogModifications": [
+    {
+      "id": "293e3b0.tmdb.latest",
+      "name": "Latest Releases",
+      "type": "movie",
+      "enabled": true,
+      "shuffle": false,
+      "usePosterService": false,
+      "hideable": true,
+      "searchable": false,
+      "addonName": "The Movie Database"
+    },
+    {
+      "id": "293e3b0.tmdb.latest",
+      "name": "Latest Releases",
+      "type": "series",
+      "enabled": true,
+      "shuffle": false,
+      "usePosterService": false,
+      "hideable": true,
+      "searchable": false,
+      "addonName": "The Movie Database"
+    },
+    {
+      "id": "293e3b0.tmdb.trending",
+      "name": "Trending",
+      "type": "movie",
+      "enabled": false,
+      "shuffle": false,
+      "usePosterService": false,
+      "hideable": true,
+      "searchable": false,
+      "addonName": "The Movie Database"
+    },
+    {
+      "id": "293e3b0.tmdb.trending",
+      "name": "Trending",
+      "type": "series",
+      "enabled": false,
+      "shuffle": false,
+      "usePosterService": false,
+      "hideable": true,
+      "searchable": false,
+      "addonName": "The Movie Database"
+    },
+    {
+      "id": "293e3b0.tmdb.top",
+      "name": "Popular",
+      "type": "movie",
+      "enabled": false,
+      "shuffle": false,
+      "usePosterService": false,
+      "hideable": true,
+      "searchable": false,
+      "addonName": "The Movie Database"
+    },
+    {
+      "id": "293e3b0.tmdb.top",
+      "name": "Popular",
+      "type": "series",
+      "enabled": false,
+      "shuffle": false,
+      "usePosterService": false,
+      "hideable": true,
+      "searchable": false,
+      "addonName": "The Movie Database"
+    },
+    {
+      "id": "293e3b0.tmdb.year",
+      "name": "Year",
+      "type": "movie",
+      "enabled": true,
+      "shuffle": false,
+      "usePosterService": false,
+      "hideable": true,
+      "searchable": false,
+      "addonName": "The Movie Database"
+    },
+    {
+      "id": "293e3b0.tmdb.year",
+      "name": "Year",
+      "type": "series",
+      "enabled": true,
+      "shuffle": false,
+      "usePosterService": false,
+      "hideable": true,
+      "searchable": false,
+      "addonName": "The Movie Database"
+    },
+    {
+      "id": "293e3b0.streaming.nfx",
+      "name": "Netflix",
+      "type": "movie",
+      "enabled": true,
+      "shuffle": false,
+      "usePosterService": false,
+      "hideable": true,
+      "searchable": false,
+      "addonName": "The Movie Database"
+    },
+    {
+      "id": "293e3b0.streaming.nfx",
+      "name": "Netflix",
+      "type": "series",
+      "enabled": true,
+      "shuffle": false,
+      "usePosterService": false,
+      "hideable": true,
+      "searchable": false,
+      "addonName": "The Movie Database"
+    },
+    {
+      "id": "293e3b0.streaming.nfk",
+      "name": "Netflix Kids",
+      "type": "movie",
+      "enabled": false,
+      "shuffle": false,
+      "usePosterService": false,
+      "hideable": true,
+      "searchable": false,
+      "addonName": "The Movie Database"
+    },
+    {
+      "id": "293e3b0.streaming.nfk",
+      "name": "Netflix Kids",
+      "type": "series",
+      "enabled": false,
+      "shuffle": false,
+      "usePosterService": false,
+      "hideable": true,
+      "searchable": false,
+      "addonName": "The Movie Database"
+    },
+    {
+      "id": "293e3b0.streaming.hbm",
+      "name": "HBO Max",
+      "type": "movie",
+      "enabled": false,
+      "shuffle": false,
+      "usePosterService": false,
+      "hideable": true,
+      "searchable": false,
+      "addonName": "The Movie Database"
+    },
+    {
+      "id": "293e3b0.streaming.hbm",
+      "name": "HBO Max",
+      "type": "series",
+      "enabled": false,
+      "shuffle": false,
+      "usePosterService": false,
+      "hideable": true,
+      "searchable": false,
+      "addonName": "The Movie Database"
+    },
+    {
+      "id": "293e3b0.streaming.dnp",
+      "name": "Disney+",
+      "type": "movie",
+      "enabled": false,
+      "shuffle": false,
+      "usePosterService": false,
+      "hideable": true,
+      "searchable": false,
+      "addonName": "The Movie Database"
+    },
+    {
+      "id": "293e3b0.streaming.dnp",
+      "name": "Disney+",
+      "type": "series",
+      "enabled": false,
+      "shuffle": false,
+      "usePosterService": false,
+      "hideable": true,
+      "searchable": false,
+      "addonName": "The Movie Database"
+    },
+    {
+      "id": "293e3b0.streaming.amp",
+      "name": "Prime Video",
+      "type": "movie",
+      "enabled": false,
+      "shuffle": false,
+      "usePosterService": false,
+      "hideable": true,
+      "searchable": false,
+      "addonName": "The Movie Database"
+    },
+    {
+      "id": "293e3b0.streaming.amp",
+      "name": "Prime Video",
+      "type": "series",
+      "enabled": false,
+      "shuffle": false,
+      "usePosterService": false,
+      "hideable": true,
+      "searchable": false,
+      "addonName": "The Movie Database"
+    },
+    {
+      "id": "293e3b0.streaming.atp",
+      "name": "Apple TV+",
+      "type": "movie",
+      "enabled": false,
+      "shuffle": false,
+      "usePosterService": false,
+      "hideable": true,
+      "searchable": false,
+      "addonName": "The Movie Database"
+    },
+    {
+      "id": "293e3b0.streaming.atp",
+      "name": "Apple TV+",
+      "type": "series",
+      "enabled": false,
+      "shuffle": false,
+      "usePosterService": false,
+      "hideable": true,
+      "searchable": false,
+      "addonName": "The Movie Database"
+    },
+    {
+      "id": "293e3b0.streaming.pmp",
+      "name": "Paramount+",
+      "type": "movie",
+      "enabled": false,
+      "shuffle": false,
+      "usePosterService": false,
+      "hideable": true,
+      "searchable": false,
+      "addonName": "The Movie Database"
+    },
+    {
+      "id": "293e3b0.streaming.pmp",
+      "name": "Paramount+",
+      "type": "series",
+      "enabled": false,
+      "shuffle": false,
+      "usePosterService": false,
+      "hideable": true,
+      "searchable": false,
+      "addonName": "The Movie Database"
+    },
+    {
+      "id": "293e3b0.tmdb.search",
+      "name": "Search",
+      "type": "movie",
+      "enabled": true,
+      "shuffle": false,
+      "usePosterService": false,
+      "hideable": false,
+      "searchable": false,
+      "addonName": "The Movie Database"
+    },
+    {
+      "id": "293e3b0.tmdb.search",
+      "name": "Search",
+      "type": "series",
+      "enabled": true,
+      "shuffle": false,
+      "usePosterService": false,
+      "hideable": false,
+      "searchable": false,
+      "addonName": "The Movie Database"
+    }
+  ],
+  "cacheAndPlay": {
+    "streamTypes": [
+      "usenet"
+    ]
+  },
+  "checkOwned": true
+}
